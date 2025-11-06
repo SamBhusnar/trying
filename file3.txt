@@ -3,3 +3,6 @@ change 1 from master
 change 2 from master
 change 3 from master
 change 4 from master
+change 1 in bug-fix
+change 2 in bug-fix
+change 3 in bug-fix
