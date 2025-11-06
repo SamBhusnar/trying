@@ -1,2 +1,3 @@
 this is file3
 change 1 in bug-fix
+change 2 in bug-fix
