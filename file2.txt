@@ -4,3 +4,6 @@ change 1 from bug-fix
 asdf
 asdfasdf
 change in file2.txt from master
+adflkasdlfk
+change in file2.txt from pink-mode
+change 3 in file2.txt from pink-mode
