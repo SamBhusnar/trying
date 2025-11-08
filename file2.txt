@@ -3,3 +3,4 @@ file changes2asdf
 change 1 from bug-fix
 asdf
 asdfasdf
+change in file2.txt from master
