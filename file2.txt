@@ -7,3 +7,4 @@ change in file2.txt from master
 adflkasdlfk
 change in file2.txt from pink-mode
 change 3 in file2.txt from pink-mode
+change 4 in file2.txt from pink-mode
